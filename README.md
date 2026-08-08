@@ -26,13 +26,6 @@ Lavoro nel settore della **certificazione del software**, dove mi occupo di:
 - **Costruzione di agenti intelligenti** e sistemi autonomi  
 
 
----
-
-## 📫 Contatti
-
-- **LinkedIn:** *https://www.linkedin.com/in/francesco-stiro-63b203202?utm_source=share_via&utm_content=profile&utm_medium=member_ios*  
-
-
 
 
 
