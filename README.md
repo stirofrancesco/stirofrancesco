@@ -1,6 +1,6 @@
 # 👋 Ciao, sono Francesco
 
-🎯 **QA Engineer – Software Certification @ Poste Italiane**  
+🎯 **QA Engineer &  AI Engineer – Software Certification @ Poste Italiane**  
 🤖 **Sviluppo di soluzioni agentiche e automi**  
 🎓 **Laurea Magistrale in Informatica** – Università degli Studi di Catania  
 📍 Roma (Italia)
