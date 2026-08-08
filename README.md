@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Ciao, sono Francesco
 
-<!--
-**stirofrancesco/stirofrancesco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **QA Engineer – Software Certification @ Poste Italiane**  
+🤖 **Sviluppo di soluzioni agentiche e automi**  
+🎓 **Laurea Magistrale in Informatica** – Università degli Studi di Catania  
+📍 Roma (Italia)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Cosa faccio
+
+Lavoro nel settore della **certificazione del software**, dove mi occupo di:
+
+- **Quality Assurance** e processi di certificazione  
+- **Progettazione di agenti intelligenti** 
+- **Costruzione di automi operativi**
+- **Sperimentazione con modelli linguistici**, workflow autonomi e sistemi multi‑agent 
+
+---
+
+## 🔬 Interessi e ricerca personale
+
+- **Informatica quantistica** e algoritmi quantistici  
+- **Algoritmi & Strutture Dati**, con particolare interesse per gli **algoritmi su stringhe**  
+- **Machine Learning & Deep Learning**  
+- **Costruzione di agenti intelligenti** e sistemi autonomi  
+
+
+---
+
+## 📫 Contatti
+
+- **LinkedIn:** *https://www.linkedin.com/in/francesco-stiro-63b203202?utm_source=share_via&utm_content=profile&utm_medium=member_ios*  
+
+
+
+
+
