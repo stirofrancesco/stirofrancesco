@@ -1,4 +1,4 @@
-# 👋 Ciao, sono Francesco
+# 👋 Ciao, sono Francesco Stiro
 
 🎯 **QA Engineer &  AI Engineer – Software Certification @ Poste Italiane**  
 🤖 **Sviluppo di soluzioni agentiche e automi**  
